@@ -27,7 +27,6 @@ Open `http://<server>:3000`. Update with `docker compose pull && docker compose 
 | `ORIGIN`       |          | Plain http only: the URL the app is opened with. Not needed behind an https proxy. |
 | `DATA_DIR`     | `./data` | Host path of the database (`app.db`). It is only a cache and safe to delete.       |
 | `PORT`         | `3000`   | Host port.                                                                         |
-| `PUID`, `PGID` | `1000`   | Owner of the database files. Use `0` with rootless Docker.                         |
 
 ## Contributing
 
