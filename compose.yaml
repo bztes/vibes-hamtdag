@@ -1,0 +1,15 @@
+# Settings go into a .env file next to this file, see .env.example.
+
+services:
+  hamtdag:
+    image: ghcr.io/bztes/vibes-hamtdag:latest
+    restart: unless-stopped
+    # The database files belong to this user (create the folder before the first start)
+    user: '${PUID:-1000}:${PGID:-1000}'
+    environment:
+      - ORIGIN
+    ports:
+      - '${PORT:-3000}:3000'
+    volumes:
+      # Database with the cached addresses and pickup schedules
+      - ${DATA_DIR:-./data}:/data

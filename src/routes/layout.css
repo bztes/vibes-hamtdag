@@ -1,0 +1,23 @@
+@import 'tailwindcss';
+
+/* Affärsverkens palette, taken from affarsverken.se */
+@theme {
+	--color-brand-50: #e9f5fc;
+	--color-brand-100: #d2ebf9;
+	--color-brand-200: #a8d7f3;
+	--color-brand-300: #6fbcea;
+	--color-brand-400: #3fa9e4;
+	--color-brand-500: #1f9be0;
+	--color-brand-600: #006ab3;
+	--color-brand-700: #00528b;
+	--color-brand-800: #00416f;
+	--color-brand-900: #07304d;
+	--color-brand-950: #071f30;
+}
+
+@layer base {
+	html {
+		@apply bg-neutral-100 text-neutral-900 antialiased;
+		font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+	}
+}
