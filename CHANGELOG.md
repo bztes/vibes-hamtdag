@@ -1,5 +1,11 @@
 # @bztes/vibes-hamtdag
 
+## 0.1.1
+
+### Patch Changes
+
+- [`ff6a63c`](https://github.com/bztes/vibes-hamtdag/commit/ff6a63c9bb695645dd0ee4a3098dd34ce8c0e489) Thanks [@bztes](https://github.com/bztes)! - Remove `PUID`/`PGID` settings
+
 ## 0.1.0
 
 ### Minor Changes
