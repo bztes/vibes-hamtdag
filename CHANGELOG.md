@@ -1,5 +1,11 @@
 # @bztes/vibes-hamtdag
 
+## 0.1.2
+
+### Patch Changes
+
+- [`f490c6b`](https://github.com/bztes/vibes-hamtdag/commit/f490c6b58137ff3d137c8a21293ba819b267ee62) Thanks [@bztes](https://github.com/bztes)! - Cache calendar feeds for a week, configurable with `CALENDAR_CACHE_DAYS`
+
 ## 0.1.1
 
 ### Patch Changes
