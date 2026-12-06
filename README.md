@@ -22,11 +22,12 @@ Open `http://<server>:3000`. Update with `docker compose pull && docker compose 
 
 ## Configuration (`.env`)
 
-| Variable       | Default  | Description                                                                        |
-| -------------- | -------- | ---------------------------------------------------------------------------------- |
-| `ORIGIN`       |          | Plain http only: the URL the app is opened with. Not needed behind an https proxy. |
-| `DATA_DIR`     | `./data` | Host path of the database (`app.db`). It is only a cache and safe to delete.       |
-| `PORT`         | `3000`   | Host port.                                                                         |
+| Variable              | Default  | Description                                                                        |
+| --------------------- | -------- | ---------------------------------------------------------------------------------- |
+| `ORIGIN`              |          | Plain http only: the URL the app is opened with. Not needed behind an https proxy. |
+| `DATA_DIR`            | `./data` | Host path of the database (`app.db`). It is only a cache and safe to delete.       |
+| `PORT`                | `3000`   | Host port.                                                                         |
+| `CALENDAR_CACHE_DAYS` | `7`      | How long browsers and calendar apps may cache the calendar feed, in days.          |
 
 ## Contributing
 

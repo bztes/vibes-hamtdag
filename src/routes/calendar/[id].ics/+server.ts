@@ -1,8 +1,11 @@
 import { error } from '@sveltejs/kit';
+import { CALENDAR_CACHE_DAYS } from '$app/env/private';
 import { getBuilding } from '#lib/server/affarsverken.ts';
 import { buildCalendar } from '#lib/ical.ts';
 import { idFromLegacyKey, isBuildingId } from '#lib/address-url.ts';
 import type { RequestHandler } from './$types';
+
+const cacheControl = `public, max-age=${Math.round(CALENDAR_CACHE_DAYS * 24 * 60 * 60)}, stale-while-revalidate=86400`;
 
 /**
  * GET /calendar/<building id>.ics?reminder=18
@@ -25,7 +28,7 @@ export const GET: RequestHandler = async ({ params, url, setHeaders }) => {
 	setHeaders({
 		'Content-Type': 'text/calendar; charset=utf-8',
 		'Content-Disposition': `inline; filename="sophamtning.ics"`,
-		'Cache-Control': 'public, max-age=3600, s-maxage=21600, stale-while-revalidate=86400'
+		'Cache-Control': cacheControl
 	});
 	return new Response(buildCalendar(building, { reminderHour }));
 };
