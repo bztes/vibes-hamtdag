@@ -1,6 +1,6 @@
 {
 	"name": "@bztes/vibes-hamtdag",
-	"version": "0.1.2",
+	"version": "0.1.3",
 	"private": true,
 	"license": "AGPL-3.0-or-later",
 	"packageManager": "pnpm@12.21.0",
