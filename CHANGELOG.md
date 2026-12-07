@@ -1,5 +1,11 @@
 # @bztes/vibes-hamtdag
 
+## 0.1.3
+
+### Patch Changes
+
+- [`d27696b`](https://github.com/bztes/vibes-hamtdag/commit/d27696bd4bed92ad3aa843c6f300166eaa9612cf) Thanks [@bztes](https://github.com/bztes)! - Add an app icon to the browser tab
+
 ## 0.1.2
 
 ### Patch Changes
